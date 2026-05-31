@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenspdate",
+        "uuid": 20240874,
+        "checksum": "t163e"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
